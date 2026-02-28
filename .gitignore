@@ -1,6 +1,18 @@
-.env
-venv/
+# Python
 __pycache__/
-*.csv
-amazon_products.csv
-amazon_categories.csv
+venv/
+.env
+*.pyc
+
+# ML Models (Too large for GitHub)
+backend/models/
+*.pkl
+
+# Node/React
+node_modules/
+dist/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
